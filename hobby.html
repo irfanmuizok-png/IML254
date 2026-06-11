@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hobby | My Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+body{
+background-image:url("Wallpaper.jpg");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+min-height:100vh;
+color:white;
+}
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.65);
+z-index:-1;
+}
+header{
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+top:0;
+left:0;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+.logo{
+font-size:28px;
+font-weight:700;
+color:#ff3b30;
+}
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-size:15px;
+transition:0.3s;
+}
+nav a:hover{
+color:#ff3b30;
+}
+.about{
+width:90%;
+max-width:1200px;
+margin:140px auto 60px;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:60px;
+}
+.about-content{
+flex:1;
+}
+.about-content h1{
+font-size:50px;
+margin-bottom:20px;
+color:#ff3b30;
+}
+.about-content p{
+line-height:1.9;
+color:#e0e0e0;
+text-align:justify;
+margin-bottom:25px;
+}
+.info-container{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+.info-box{
+background:rgba(20,20,20,0.85);
+border:1px solid #ff3b30;
+border-radius:15px;
+padding:20px;
+transition:0.3s;
+}
+.info-box:hover{
+transform:translateY(-5px);
+}
+.info-box h3{
+color:#ff3b30;
+margin-bottom:10px;
+}
+.info-box p{
+margin:0;
+font-size:14px;
+color:#cccccc;
+}
+.about-image{
+flex:1;
+display:flex;
+justify-content:center;
+}
+.slider{
+position:relative;
+width:100%;
+max-width:380px;
+overflow:hidden;
+border-radius:25px;
+border:3px solid #ff3b30;
+box-shadow:0 15px 35px rgba(0,0,0,0.5);
+}
+.slides{
+display:flex;
+transition:transform 0.5s ease;
+}
+.slides img{
+width:100%;
+height:450px;
+object-fit:cover;
+flex-shrink:0;
+}
+.btn{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:rgba(0,0,0,0.5);
+border:none;
+color:white;
+font-size:22px;
+width:45px;
+height:45px;
+border-radius:50%;
+cursor:pointer;
+transition:0.3s;
+}
+.btn:hover{
+background:#ff3b30;
+}
+.prev{
+left:15px;
+}
+.next{
+right:15px;
+}
+@media(max-width:900px){
+.about{
+flex-direction:column-reverse;
+text-align:center;
+}
+.about-content p{
+text-align:center;
+}
+.info-container{
+grid-template-columns:1fr;
+}
+nav{
+display:none;
+}
+.about-content h1{
+font-size:40px;
+}
+.slides img{
+height:300px;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Irfan.</div>
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT</a>
+<a href="hobby.html">HOBBY</a>
+<a href="friends.html">FRIENDS</a>
+<a href="academic.html">ACADEMIC</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+</header>
+<section class="about">
+<div class="about-content">
+<h1>My Hobby</h1>
+<p>
+Football is one of my favourite hobbies. I enjoy playing football
+with my friends during my free time because it helps me stay active,
+healthy, and fit.
+Football is not only a fun sport but also teaches important values
+such as teamwork, discipline, and determination.
+I usually play as a midfielder because I enjoy controlling the game
+and helping both the defense and attack.
+Beside playing football, I also enjoy watching football matches and
+supporting my favourite teams. Watching professional players inspires
+me to improve my skills and learn new techniques.
+Football has become an important part of my life because it allows me
+to relax, make friends, and develop confidence.
+</p>
+<div class="info-container">
+<div class="info-box">
+<h3>⚽ Favourite Position</h3>
+<p>Midfielder</p>
+</div>
+<div class="info-box">
+<h3>🏃 Activity</h3>
+<p>Playing football with friends</p>
+</div>
+<div class="info-box">
+<h3>🔥 Favourite Part</h3>
+<p>Teamwork and competition</p>
+</div>
+<div class="info-box">
+<h3>🎯 Goal</h3>
+<p>Improve football skills and fitness</p>
+</div>
+</div>
+</div>
+<div class="about-image">
+<div class="slider">
+<div class="slides" id="slides">
+<img src="Hobby1.jpg" alt="Photo 1">
+<img src="Hobby2.jpg" alt="Photo 2">
+<img src="Hobby3.jpg" alt="Photo 3">
+<img src="Hobby4.jpg" alt="Photo 4">
+</div>
+<button class="btn prev" onclick="prevSlide()">&#10094;</button>
+<button class="btn next" onclick="nextSlide()">&#10095;</button>
+</div>
+</div>
+</section>
+<script>
+let currentIndex = 0;
+const slides = document.getElementById("slides");
+const totalSlides = slides.children.length;
+function showSlide(index){
+if(index >= totalSlides){
+currentIndex = 0;
+} else if(index < 0){
+currentIndex = totalSlides - 1;
+} else {
+currentIndex = index;
+}
+slides.style.transform = `translateX(-${currentIndex * 100}%)`;
+}
+function nextSlide(){
+showSlide(currentIndex + 1);
+}
+function prevSlide(){
+showSlide(currentIndex - 1);
+}
+setInterval(nextSlide, 3000);
+</script>
+</body>
+</html>
+      

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Family | My Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+body{
+background-image:url("Wallpaper.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+min-height:100vh;
+color:white;
+}
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+z-index:-1;
+}
+header{
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+top:0;
+left:0;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+.logo{
+font-size:28px;
+font-weight:700;
+color:#ff3b30;
+}
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+font-size:15px;
+transition:0.3s;
+}
+nav a:hover{
+color:#ff3b30;
+}
+.about{
+width:90%;
+max-width:1200px;
+margin:140px auto 60px;
+display:flex;
+gap:50px;
+align-items:flex-start;
+}
+.about-image{
+flex:1;
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+.about-image img{
+width:100%;
+height:230px;
+object-fit:cover;
+border-radius:15px;
+border:3px solid #ff3b30;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+transition:0.4s;
+}
+.about-image img:hover{
+transform:scale(1.05);
+}
+.about-content{
+flex:1;
+}
+.info-card{
+background:rgba(20,20,20,0.85);
+border:1px solid #ff3b30;
+border-radius:15px;
+padding:20px;
+}
+.info-card h3{
+color:#ff3b30;
+margin-bottom:10px;
+}
+.info-card p{
+font-size:15px;
+line-height:1.8;
+color:#e5e5e5;
+text-align:justify;
+}
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+border:2px solid #ff3b30;
+border-radius:30px;
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+.btn:hover{
+background:#ff3b30;
+}
+@media(max-width:900px){
+.about{
+flex-direction:column;
+text-align:center;
+}
+.about-image{
+width:100%;
+}
+.about-image img{
+height:180px;
+}
+nav{
+display:none;
+}
+.info-card p{
+text-align:center;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Irfan.</div>
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT</a>
+<a href="hobby.html">HOBBY</a>
+<a href="friends.html">FRIENDS</a>
+<a href="academic.html">ACADEMIC</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+</header>
+<section class="about">
+<div class="about-image">
+<img src="Friend1.jpg" alt="Family Photo 1">
+<img src="Friend2.jpg" alt="Family Photo 2">
+<img src="Friend3.jpg" alt="Family Photo 3">
+<img src="Friend4.jpg" alt="Family Photo 4">
+</div>
+<div class="about-content">
+<div class="info-card">
+<h3>Friends</h3>
+<p>
+Friends are an important part of my life. They are always there to support me,
+share happy moments, and help me during difficult times. I am grateful to have
+friends who understand me and stay by my side no matter what.
+<br><br>
+We have created many memories together, from simple everyday conversations to
+unforgettable experiences that I will always cherish. They make my life more
+enjoyable and meaningful, and I truly appreciate every moment spent with them.
+<br><br>
+True friends are rare, and I am lucky to have people who care, listen, and
+encourage me to become a better person. No matter where life takes us, I
+believe our friendship will always remain strong.
+</p>
+</div>
+<a href="gallery.html" class="btn">View Gallery</a>
+</div>
+</section>
+</body>
+</html>

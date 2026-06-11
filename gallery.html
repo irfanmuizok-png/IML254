@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | My Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+body{
+background-image:url("Wallpaper.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+min-height:100vh;
+color:white;
+}
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+z-index:-1;
+}
+header{
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+top:0;
+left:0;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+.logo{
+font-size:28px;
+font-weight:700;
+color:white;
+}
+nav a{
+text-decoration:none;
+color:white;
+margin-left:25px;
+font-size:15px;
+transition:0.3s;
+}
+nav a:hover{
+color:#cccccc;
+}
+.gallery-section{
+width:90%;
+max-width:1400px;
+margin:140px auto 60px;
+}
+.gallery-title{
+text-align:center;
+font-size:55px;
+margin-bottom:40px;
+font-weight:700;
+}
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+.gallery-grid img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+transition:0.4s ease;
+cursor:pointer;
+}
+.gallery-grid img:hover{
+transform:scale(1.04);
+}
+@media(max-width:1000px){
+.gallery-grid{
+grid-template-columns:repeat(2,1fr);
+}
+.gallery-grid img{
+height:300px;
+}
+}
+@media(max-width:768px){
+.gallery-grid{
+grid-template-columns:1fr;
+}
+.gallery-grid img{
+height:300px;
+}
+.gallery-title{
+font-size:38px;
+}
+nav{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Irfan.</div>
+<nav>
+<a href="index.html">HOME</a>
+<a href="about.html">ABOUT</a>
+<a href="hobby.html">HOBBY</a>
+<a href="friends.html">FRIENDS</a>
+<a href="academic.html">ACADEMIC</a>
+<a href="gallery.html">GALLERY</a>
+<a href="contact.html">CONTACT</a>
+</nav>
+</header>
+<section class="gallery-section">
+<h1 class="gallery-title">My Gallery</h1>
+<div class="gallery-grid">
+<img src="Gallery1.jpg" alt="Gallery Photo 1">
+<img src="Gallery2.jpg" alt="Gallery Photo 2">
+<img src="Gallery3.jpg" alt="Gallery Photo 3">
+<img src="Gallery4.jpg" alt="Gallery Photo 4">
+<img src="Gallery5.jpg" alt="Gallery Photo 5">
+<img src="Gallery6.jpg" alt="Gallery Photo 6">
+<img src="Gallery7.jpg" alt="Gallery Photo 7">
+<img src="Gallery8.jpg" alt="Gallery Photo 8">
+<img src="Gallery9.jpg" alt="Gallery Photo 9">
+</div>
+</section>
+</body>
+</html>
